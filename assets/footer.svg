@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="footerGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d13" stop-opacity="1"/>
+      <stop offset="22%" stop-color="#090d13" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#2dd4bf" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="78%" stop-color="#090d13" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#090d13" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="footerSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="4" width="1199" height="16" rx="6" fill="#090d13" stroke="#21262d" stroke-width="1"/>
+  <rect x="1" y="5" width="1198" height="14" rx="5" fill="url(#footerSoft)"/>
+  <rect x="120" y="10.5" width="960" height="3" rx="1.5" fill="url(#footerGlow)"/>
+</svg>

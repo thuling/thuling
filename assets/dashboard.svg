@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-label="Dashboard de Linguagens e Atividade — @thuling">
+  <defs>
+    <linearGradient id="panelGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="stackBarClip">
+      <rect x="530" y="68" width="425" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="998" height="378" rx="14" fill="#090d13" stroke="#21262d" stroke-width="1.2"/>
+
+  <!-- ================= TOP-LEFT PANEL: Radar de Linguagens ================= -->
+  <rect x="20" y="20" width="465" height="245" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <rect x="20" y="20" width="465" height="245" rx="10" fill="url(#panelGlow)"/>
+  <text x="42" y="47" fill="#2dd4bf" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Radar de Linguagens</text>
+
+  <!-- Radar Grid (center: 252, 140 | R=68) -->
+  <polygon points="252,72 320,140 252,208 184,140" fill="none" stroke="#21262d" stroke-width="1"/>
+  <polygon points="252,95 297,140 252,185 207,140" fill="none" stroke="#21262d" stroke-width="1"/>
+  <polygon points="252,117 275,140 252,163 229,140" fill="none" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Radar Axes -->
+  <line x1="252" y1="72" x2="252" y2="208" stroke="#21262d" stroke-width="1"/>
+  <line x1="184" y1="140" x2="320" y2="140" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Data Polygon (Python 30% -> 60px, Java 30% -> 60px, JS/TS 20% -> 42px, HTML/CSS 20% -> 42px) -->
+  <polygon points="252,80 312,140 252,182 210,140" fill="#2dd4bf" fill-opacity="0.22" stroke="#2dd4bf" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="252" cy="80" r="3.5" fill="#2dd4bf"/>
+  <circle cx="312" cy="140" r="3.5" fill="#2dd4bf"/>
+  <circle cx="252" cy="182" r="3.5" fill="#2dd4bf"/>
+  <circle cx="210" cy="140" r="3.5" fill="#2dd4bf"/>
+
+  <!-- Axis Labels -->
+  <text x="252" y="61" text-anchor="middle" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500">Python</text>
+  <text x="332" y="144" text-anchor="start" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500">Java</text>
+  <text x="252" y="226" text-anchor="middle" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500">JS / TS</text>
+  <text x="172" y="144" text-anchor="end" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500">HTML / CSS</text>
+
+  <!-- Panel Caption -->
+  <text x="42" y="248" fill="#6e7681" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="10.5">Distribuição nos repositórios públicos</text>
+
+  <!-- ================= TOP-RIGHT PANEL: Principais Linguagens ================= -->
+  <rect x="505" y="20" width="475" height="245" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="530" y="47" fill="#2dd4bf" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Principais Linguagens</text>
+
+  <!-- Multi-segment Summary Bar (425px total) -->
+  <g clip-path="url(#stackBarClip)">
+    <rect x="530" y="68" width="128" height="8" fill="#2dd4bf"/>
+    <rect x="658" y="68" width="127" height="8" fill="#38bdf8"/>
+    <rect x="785" y="68" width="85" height="8" fill="#818cf8"/>
+    <rect x="870" y="68" width="85" height="8" fill="#f472b6"/>
+  </g>
+
+  <!-- Row 1: Python (30%) -->
+  <circle cx="536" cy="103" r="4" fill="#2dd4bf"/>
+  <text x="548" y="107" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500">Python</text>
+  <text x="955" y="107" text-anchor="end" fill="#2dd4bf" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="600">30%</text>
+  <rect x="530" y="114" width="425" height="5" rx="2.5" fill="#161b22"/>
+  <rect x="530" y="114" width="128" height="5" rx="2.5" fill="#2dd4bf"/>
+
+  <!-- Row 2: Java (30%) -->
+  <circle cx="536" cy="139" r="4" fill="#38bdf8"/>
+  <text x="548" y="143" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500">Java</text>
+  <text x="955" y="143" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="600">30%</text>
+  <rect x="530" y="150" width="425" height="5" rx="2.5" fill="#161b22"/>
+  <rect x="530" y="150" width="128" height="5" rx="2.5" fill="#38bdf8"/>
+
+  <!-- Row 3: JS / TypeScript (20%) -->
+  <circle cx="536" cy="175" r="4" fill="#818cf8"/>
+  <text x="548" y="179" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500">JS / TypeScript</text>
+  <text x="955" y="179" text-anchor="end" fill="#818cf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="600">20%</text>
+  <rect x="530" y="186" width="425" height="5" rx="2.5" fill="#161b22"/>
+  <rect x="530" y="186" width="85" height="5" rx="2.5" fill="#818cf8"/>
+
+  <!-- Row 4: HTML / CSS (20%) -->
+  <circle cx="536" cy="211" r="4" fill="#f472b6"/>
+  <text x="548" y="215" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500">HTML / CSS</text>
+  <text x="955" y="215" text-anchor="end" fill="#f472b6" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="600">20%</text>
+  <rect x="530" y="222" width="425" height="5" rx="2.5" fill="#161b22"/>
+  <rect x="530" y="222" width="85" height="5" rx="2.5" fill="#f472b6"/>
+
+  <!-- Panel Caption -->
+  <text x="530" y="248" fill="#6e7681" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="10.5">33 repositórios autorais · @thuling</text>
+
+  <!-- ================= BOTTOM 4-COLUMN KPI BAR ================= -->
+  <rect x="20" y="282" width="960" height="78" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Vertical Dividers -->
+  <line x1="260" y1="298" x2="260" y2="344" stroke="#21262d" stroke-width="1"/>
+  <line x1="500" y1="298" x2="500" y2="344" stroke="#21262d" stroke-width="1"/>
+  <line x1="740" y1="298" x2="740" y2="344" stroke="#21262d" stroke-width="1"/>
+
+  <!-- KPI 1 -->
+  <text x="140" y="311" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" letter-spacing="0.4">Repositórios</text>
+  <text x="140" y="340" text-anchor="middle" fill="#2dd4bf" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="22" font-weight="700">34</text>
+
+  <!-- KPI 2 -->
+  <text x="380" y="311" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" letter-spacing="0.4">Apps em Produção</text>
+  <text x="380" y="340" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="22" font-weight="700">4</text>
+
+  <!-- KPI 3 -->
+  <text x="620" y="311" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" letter-spacing="0.4">Stack Core</text>
+  <text x="620" y="339" text-anchor="middle" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="18" font-weight="700">TS · Py · Java</text>
+
+  <!-- KPI 4 -->
+  <text x="860" y="311" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" letter-spacing="0.4">Formação</text>
+  <text x="860" y="339" text-anchor="middle" fill="#e6edf3" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="18" font-weight="700">ADS · PE</text>
+</svg>
