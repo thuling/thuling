@@ -1,64 +1,48 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Thúlio Gabriel — Full Stack &amp; Back-End Developer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark_mode.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light_mode.svg">
+    <img alt="Thúlio Gabriel — GitHub Profile" src="./assets/dark_mode.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/th%C3%BAlio-gabriel-ads/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn" />
-  </a>
-  <a href="mailto:thulioggomes@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=2dd4bf" alt="E-mail" />
-  </a>
-  <a href="https://www.instagram.com/thulingab/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=2dd4bf" alt="Instagram" />
-  </a>
-  <a href="https://farol-financas-next.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Farol_Finan%C3%A7as-0d1117?style=for-the-badge&logo=vercel&logoColor=e6edf3" alt="Farol Finanças" />
-  </a>
+  <samp>
+    <a href="https://farol-financas-next.vercel.app">farol finanças</a> ·
+    <a href="https://www.linkedin.com/in/th%C3%BAlio-gabriel-ads/">linkedin</a> ·
+    <a href="https://www.instagram.com/thulingab/">instagram</a> ·
+    <a href="mailto:thulioggomes@gmail.com">email</a>
+  </samp>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="68%" valign="top">
+# Olá, eu sou o Thúlio
 
-### Olá, eu sou o Thúlio Gabriel
+Graduando em Análise e Desenvolvimento de Sistemas em Pernambuco, Brasil. Trabalho com desenvolvimento **Full Stack e Back-End**, construindo aplicações web modernas, APIs seguras e automações com dados.
 
-Desenvolvedor **Full Stack e Back-End** de Pernambuco, Brasil, graduando em **Análise e Desenvolvimento de Sistemas (ADS)**.
+No dia a dia foco em **TypeScript**, **Next.js**, **Node.js**, **Python (FastAPI)** e **Java** — cuidando desde modelagem em **PostgreSQL / Prisma** e autenticação (**2FA**, **RBAC**) até infraestrutura com **Docker** e **Nginx**.
 
-Construo plataformas web completas, APIs REST seguras, sistemas multi-tenant e automações com foco em problemas reais e código sustentável em produção.
+## O que estou construindo
 
-- **Stack principal:** TypeScript, Next.js / React, Node.js (Express), Python (FastAPI) e Java.
-- **Dados & Infra:** PostgreSQL, MySQL, Prisma ORM, Redis, Docker e Nginx.
-- **Foco atual:** Arquitetura limpa, segurança de aplicações (autenticação, RBAC, 2FA) e performance.
+- **[Farol Finanças](https://farol-financas-next.vercel.app)** ([código](https://github.com/thuling/farol-financas-next)) — plataforma de finanças pessoais com autenticação 2FA por e-mail, importação CSV/OFX e integração Open Finance (`Next.js 15`, `TypeScript`, `Prisma`, `PostgreSQL`)
+- **[Mapa Verde](https://github.com/thuling/mapa-verde)** — analisador geoespacial de áreas verdes urbanas com mapas interativos e exportação em GeoPackage (`Python`, `OSMnx`, `GeoPandas`, `Folium`)
+- **[Desafio Back-End Valcann](https://github.com/thuling/desafio-back-end-valcann)** — modelagem relacional e API REST com paginação e filtros (`Python`, `FastAPI`, `SQL`)
+- **[SystemXadrezJAVA](https://github.com/thuling/SystemXadrezJAVA)** — engine completa de xadrez aplicando Programação Orientada a Objetos e regras oficiais (`Java`)
+- **[Kailane Silva Portfolio](https://kailane-silva.vercel.app)** ([código](https://github.com/thuling/kailane-silva-portfolio)) — portfólio em produção desenvolvido sob medida (`HTML`, `CSS`)
 
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img src="./assets/emblem.png" alt="Thúlio Gabriel Emblem" width="210" />
-    </td>
-  </tr>
-</table>
+## Stack
 
-<h3 align="center">Linguagens & Atividade</h3>
-
-<p align="center">
-  <img src="./assets/dashboard.svg" alt="Dashboard de Linguagens e Atividade" width="100%" />
-</p>
-
-<h3 align="center">Projetos em Destaque</h3>
-
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| [**farol-financas-next**](https://github.com/thuling/farol-financas-next) · [demo](https://farol-financas-next.vercel.app) | Plataforma de finanças pessoais com 2FA por e-mail, importação CSV/OFX e integração Open Finance | `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` |
-| [**mapa-verde**](https://github.com/thuling/mapa-verde) | Mapeador geoespacial de áreas verdes urbanas com mapas interativos e GeoPackages | `Python` `OSMnx` `GeoPandas` `Folium` |
-| [**desafio-back-end-valcann**](https://github.com/thuling/desafio-back-end-valcann) | Modelagem de banco de dados relacional e API REST com paginação e filtros | `Python` `FastAPI` `SQL` |
-| [**SystemXadrezJAVA**](https://github.com/thuling/SystemXadrezJAVA) | Sistema completo de xadrez aplicando Programação Orientada a Objetos e regras completas | `Java` `POO` |
-
-<h3 align="center">Stack</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,nodejs,fastapi,prisma,postgres,redis,docker&perline=12&theme=dark" alt="Stack Tecnológica" />
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" alt="" width="100%" />
-</p>
+<code><img height="20" alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"></code>
+<code><img height="20" alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"></code>
+<code><img height="20" alt="Python" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"></code>
+<code><img height="20" alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"></code>
+<code><img height="20" alt="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"></code>
+<code><img height="20" alt="Next.js" src="https://cdn.simpleicons.org/nextdotjs/8b949e"></code>
+<code><img height="20" alt="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg"></code>
+<code><img height="20" alt="FastAPI" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg"></code>
+<code><img height="20" alt="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg"></code>
+<code><img height="20" alt="MySQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"></code>
+<code><img height="20" alt="Prisma" src="https://cdn.simpleicons.org/prisma/5A67D8"></code>
+<code><img height="20" alt="Redis" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg"></code>
+<code><img height="20" alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"></code>
+<code><img height="20" alt="Nginx" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg"></code>
+<code><img height="20" alt="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"></code>
